@@ -36,4 +36,5 @@ public class VersionProvider implements CommandLine.IVersionProvider {
                 "  Java:     " + info.javaVersion() + " (" + info.javaVendor() + ")",
                 "  OS:       " + info.osName() + " (" + info.osArch() + ")"
         };
-    }                                                                                                                                               }
+    }
+}
